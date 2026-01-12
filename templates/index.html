@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Search</title>
+   <link rel="stylesheet" href="/static/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="top-actions">
+        <button onclick="showAdd()">Add Product</button>
+        <button onclick="showSearch()">Search</button>
+      </div>
+
+      <div id="addBox" class="card" style="display: none">
+        <h3>Add Product</h3>
+        <input type="text" id="productName" placeholder="Product name" />
+        <input type="file" id="productImage" />
+        <button onclick="uploadProduct()">Save Product</button>
+      </div>
+
+      <div id="searchBox" class="card">
+        <video id="camera" autoplay playsinline></video>
+        <div id="results"></div>
+      </div>
+    </div>
+
+    <canvas id="canvas" style="display: none"></canvas>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
